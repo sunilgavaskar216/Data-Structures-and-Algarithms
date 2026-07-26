@@ -22,9 +22,9 @@ public class SortList {
 
 			if (current.val > current.next.val) { 
 				// every time the highest value will goes to the last place
-				int value = current.val;
+				int temp = current.val;
 				current.val = current.next.val;
-				current.next.val = value;
+				current.next.val = temp;
 			}
 			current = current.next;
 		}

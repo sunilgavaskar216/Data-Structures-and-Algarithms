@@ -2,7 +2,7 @@ package day_19_stacks_queues.problems;
 
 import java.util.Stack;
 
-public class ImplementQueueusingStacks {
+public class ImplementQueueUsingStacks {
 //	232. Implement Queue using Stacks
 	public static void main(String[] args) {
 		MyQueue queue = new MyQueue();
@@ -29,8 +29,8 @@ public class ImplementQueueusingStacks {
 }
 
 class MyQueue {
-	private Stack<Integer> stack1;
-	private Stack<Integer> stack2;
+	private final Stack<Integer> stack1;
+	private final Stack<Integer> stack2;
 
 	public MyQueue() {
 		stack1 = new Stack<Integer>();
